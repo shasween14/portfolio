@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Annotated Screenshots — BookFlow</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;background:#1a1d24;padding:24px}
+
+  .page-head{max-width:1280px;margin:0 auto 24px;color:#c8ccd4;font-size:.92rem;line-height:1.6}
+  .page-head h1{font-size:1.25rem;color:#fff;margin-bottom:8px}
+  .page-head code{background:#252932;padding:1px 6px;border-radius:4px;font-size:.9em}
+
+  .item{max-width:1280px;margin:0 auto 30px}
+  .item .fname{color:#7d8494;font-size:.8rem;margin-bottom:6px;font-family:ui-monospace,Consolas,monospace}
+
+  .sheet{width:1280px;background:#fff;position:relative}
+  .shot{position:relative;width:1280px;height:800px;line-height:0}
+  .shot img{width:1280px;height:800px;display:block}
+
+  .pin{position:absolute;width:26px;height:26px;border-radius:50%;
+       background:#c2260f;color:#fff;font-size:14px;font-weight:700;
+       display:flex;align-items:center;justify-content:center;
+       box-shadow:0 0 0 2.5px #fff, 0 1px 3px rgba(0,0,0,.4);
+       transform:translate(-50%,-50%)}
+
+  .legend{background:#12151c;border-top:3px solid #c2260f;padding:16px 22px 18px;height:206px}
+  .legend .hd{display:flex;justify-content:space-between;align-items:baseline;gap:20px;
+              padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid #262b36}
+  .legend .hd .t{color:#fff;font-size:17px;font-weight:700}
+  .legend .hd .t span{color:#8d95a6;font-weight:400;font-size:14px}
+  .legend .hd .who{color:#8d95a6;font-size:13px;white-space:nowrap}
+  .notes{display:grid;grid-template-columns:1fr 1fr;gap:7px 30px}
+  .note{display:grid;grid-template-columns:19px 1fr;gap:9px;align-items:start}
+  .note i{width:19px;height:19px;border-radius:50%;background:#c2260f;color:#fff;
+          font-size:11.5px;font-weight:700;font-style:normal;
+          display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .note p{color:#b9c0cd;font-size:13.5px;line-height:1.45}
+  .note p b{color:#fff;font-weight:600}
+  .note p code{font-family:ui-monospace,Consolas,monospace;font-size:.9em;color:#e2e6ee}
+  .foot{color:#6c7382;font-size:12px;margin-top:12px;padding-top:10px;border-top:1px solid #1c212b}
+</style>
+</head>
+<body>
+
+<div class="page-head">
+  <h1>Annotated screenshots — BookFlow (Next.js + Laravel)</h1>
+  1280&times;800 captures of the running app on a seeded local copy. Rendered to <code>upwork-covers/bookflow/</code>;
+  see <code>tools/bookflow/README.md</code>.
+</div>
+
+<div id="items"></div>
+
+<script>
+/* Every customer is an invented name on example.com. Pins sit on flat background, not on the element. */
+
+const STACK = 'Next.js 16 &middot; React 19 &middot; TypeScript &middot; Tailwind 4 &middot; Laravel 13 &middot; MySQL';
+
+const SHEETS = [
+  { id:'store', file:'bookflow-src/1-store.png', title:'Store', sub:'guest booking, no account needed',
+    pins:[{n:1,x:1120,y:278},{n:2,x:585,y:480},{n:3,x:900,y:601},{n:4,x:700,y:157}],
+    notes:[
+      'The step bar is worked out from the form itself: a step is ticked once its fields have a value.',
+      'Categories and services arrive with the page. Switching category filters them in the browser with no new request.',
+      'Price and duration belong to the service record. The API charges the stored price, not a figure sent by the browser.',
+      'A Next.js <b>server component</b> loads the catalogue from the Laravel API; the booking form is the client component inside it.'
+    ]},
+  { id:'complete', file:'bookflow-src/2-complete.png', title:'Booking complete', sub:'where Stripe Checkout returns the customer',
+    pins:[{n:1,x:700,y:137},{n:2,x:745,y:289},{n:3,x:850,y:366},{n:4,x:600,y:495}],
+    notes:[
+      'Reaching this page is not treated as proof of payment. It reads the booking and shows a waiting state until the status changes.',
+      'The reference is a running number generated when the booking is saved.',
+      'Status turns to Confirmed when the API receives <code>checkout.session.completed</code> and the <b>webhook signature</b> checks out. The page re-checks a few times in case the webhook is late.',
+      'The booking and the Stripe session are created in one database transaction, so a failed Stripe call leaves no booking behind.'
+    ]},
+  { id:'bookings', file:'bookflow-src/3-bookings.png', title:'Backoffice &middot; bookings', sub:'every appointment and whether it is paid',
+    pins:[{n:1,x:1225,y:180},{n:2,x:710,y:323},{n:3,x:938,y:323},{n:4,x:1170,y:488}],
+    notes:[
+      'Paid revenue adds up confirmed and completed bookings only. Pending and cancelled ones are left out.',
+      'Status tabs carry their own counts and filter the list in place.',
+      'Search narrows the same list as you type.',
+      'Pending means saved but not paid. Stripe\'s webhook moves it to Confirmed; staff can also do it by hand.'
+    ]},
+  { id:'booking-detail', file:'bookflow-src/4-booking-detail.png', title:'Backoffice &middot; booking detail', sub:'one booking and what can be done with it',
+    pins:[{n:1,x:585,y:129},{n:2,x:1125,y:344},{n:3,x:1100,y:510},{n:4,x:1020,y:631}],
+    notes:[
+      'One status drives the badge, the payment line, the progress list and the buttons.',
+      'Card details never touch the app: the customer pays on Stripe\'s hosted page.',
+      'Progress has three steps: placed, paid, appointment done.',
+      'Only the actions that fit the current status are shown. The API also refuses to cancel a completed booking, and locks the row while it updates.'
+    ]},
+  { id:'services', file:'bookflow-src/5-services.png', title:'Backoffice &middot; services', sub:'what the store offers',
+    pins:[{n:1,x:140,y:218},{n:2,x:1100,y:128},{n:3,x:505,y:345},{n:4,x:1125,y:459}],
+    notes:[
+      'Staff pages sit behind a login. Next.js redirects visitors with no session, and the API checks every request with <b>Sanctum</b>.',
+      'Create and edit share one form, with validation in Laravel form requests.',
+      'Inactive services stay in the backoffice but are not sent to the store.',
+      'Edit and delete per service. Categories have the same set of screens.'
+    ]}
+];
+
+const root = document.getElementById('items');
+
+SHEETS.forEach(function(s, idx){
+  const fname = 'bookflow-' + (idx + 1) + '-' + s.id;
+  const el = document.createElement('div');
+  el.className = 'item';
+  el.innerHTML =
+    '<div class="fname">' + fname + '.png &middot; 1280&times;1006</div>' +
+    '<div class="sheet" id="' + s.id + '">' +
+      '<div class="shot">' +
+        '<img src="' + s.file + '" alt="" />' +
+        s.pins.map(function(p){
+          return '<div class="pin" style="left:' + p.x + 'px;top:' + p.y + 'px">' + p.n + '</div>';
+        }).join('') +
+      '</div>' +
+      '<div class="legend">' +
+        '<div class="hd">' +
+          '<div class="t">' + s.title + ' <span>&mdash; ' + s.sub + '</span></div>' +
+          '<div class="who">' + STACK + '</div>' +
+        '</div>' +
+        '<div class="notes">' +
+          s.notes.map(function(t, i){
+            return '<div class="note"><i>' + (i + 1) + '</i><p>' + t + '</p></div>';
+          }).join('') +
+        '</div>' +
+        '<div class="foot">Screenshot of the running application on seeded demo data. Customer names and contact details are invented.</div>' +
+      '</div>' +
+    '</div>';
+  root.appendChild(el);
+});
+</script>
+
+</body>
+</html>

@@ -67,7 +67,7 @@
   <div class="grid3">
    <div class="card"><span class="slug">/bug-fixing</span><h3>Laravel / PHP bug fixing &amp; maintenance</h3><p>Errors, broken pages, failing jobs and framework upgrades. I reproduce the problem, fix the cause and tell you what changed.</p><p class="seen">Seen in: <a href="#qbot">QBot</a>, <a href="#appolous-bms">Appolous BMS</a></p></div>
    <div class="card"><span class="slug">/api</span><h3>REST APIs &amp; third-party integrations</h3><p>APIs for web and mobile apps, with authentication, validation and permissions, or a connection from your app to an external service and its webhooks.</p><p class="seen">Seen in: <a href="#qbotu">QBotu</a>, <a href="#qbot">QBot</a>, <a href="#qparking-cloud">QParking Cloud</a></p></div>
-   <div class="card"><span class="slug">/frontend</span><h3>React / TypeScript front-ends</h3><p>Admin portals, dashboards and customer-facing apps built against your API or one I build alongside it.</p><p class="seen">Seen in: <a href="#qparking-cloud">QParking Cloud</a>, <a href="#qbotu">QBotu</a></p></div>
+   <div class="card"><span class="slug">/frontend</span><h3>React, Next.js &amp; TypeScript front-ends</h3><p>Admin portals, dashboards and customer-facing apps built against your API or one I build alongside it.</p><p class="seen">Seen in: <a href="#qparking-cloud">QParking Cloud</a>, <a href="#qbotu">QBotu</a>, <a href="#bookflow">BookFlow</a></p></div>
    <div class="card"><span class="slug">/saas</span><h3>SaaS &amp; custom web applications</h3><p>New builds from database schema to Docker deployment, including multi-tenant structure, roles and permissions, and reporting.</p><p class="seen">Seen in: <a href="#qbot">QBot</a>, <a href="#qparking-cloud">QParking Cloud</a></p></div>
    <div class="card"><span class="slug">/integrations</span><h3>Payment, accounting, e-commerce &amp; courier integrations</h3><p>Stripe, GKASH, QuickBooks, Xero, Shopify, Lazada, Lalamove, Borzo and LHDN MyInvois e-invoicing.</p><p class="seen">Seen in: <a href="#february-bloom">February Bloom</a>, <a href="#saltycustoms">SaltyCustoms</a>, <a href="#qbot">QBot</a></p></div>
    <div class="card"><span class="slug">/performance</span><h3>Performance, queues &amp; background jobs</h3><p>Moving slow work onto queues, caching, scheduled jobs, and tracking down slow queries and pages.</p><p class="seen">Seen in: <a href="#appolous-bms">Appolous BMS</a>, <a href="#qbot">QBot</a></p></div>
@@ -83,7 +83,7 @@
   <div class="sec-head">
    <p class="eyebrow">Selected Work</p>
    <h2>Systems I've built and worked on</h2>
-   <p class="lead">These projects come from my employed roles and belong to those companies. They're here to show the kind of work I do, so I describe my own part and keep client details private.</p>
+   <p class="lead">Most of these projects come from my employed roles and belong to those companies. They're here to show the kind of work I do, so I describe my own part and keep client details private.</p>
    <p class="lead">The screenshots are real captures of the running apps on sanitised data. Click one for the annotated view.</p>
   </div>
 
@@ -106,15 +106,15 @@
      <p class="role">Lead developer</p>
     </div>
     <div class="proj-text">
-     <p>Each business on the platform gets its own back-office, a branded online storefront and a connection for its POS and kiosk devices, with tenants kept strictly apart. I've led it since the first commit. It's a Laravel 12 app with separate APIs for the back-office and the POS/Kiosk clients, and I wrote the server-side code and the interfaces.</p>
-     <ul class="stack"><li>Laravel 12</li><li>Blade</li><li>Bootstrap 5</li><li>MySQL</li><li>GKASH</li><li>QuickBooks</li><li>Xero</li><li>Pusher</li></ul>
+     <p>Each business on the platform gets its own back-office, a branded online storefront and a connection for its POS and kiosk devices, with tenants kept strictly apart. I've led it since the first commit. It's a Laravel app with separate APIs for the back-office and the POS/Kiosk clients, and I wrote the server-side code and the interfaces.</p>
+     <ul class="stack"><li>Laravel</li><li>Blade</li><li>Bootstrap</li><li>MySQL</li><li>GKASH</li><li>QuickBooks</li><li>Xero</li><li>Pusher</li></ul>
      <details>
       <summary>What I built</summary>
       <ul class="points">
        <li>Sanctum token auth, Spatie permissions, and a modular API layout that keeps tenants apart</li>
        <li>GKASH for payments, QuickBooks and Xero for accounting</li>
        <li>Pusher for real-time events, Mailgun for transactional email, plus PDF and Excel report exports</li>
-       <li>All 267 Blade templates are mine. The back-office is Bootstrap 5 and jQuery with DataTables, Select2 and ApexCharts. The webstore theme is white-label, so each store gets its own branding, and it handles RTL</li>
+       <li>All 267 Blade templates are mine. The back-office is Bootstrap and jQuery with DataTables, Select2 and ApexCharts. The webstore theme is white-label, so each store gets its own branding, and it handles RTL</li>
        <li>Wrote the CSS for the signup page and the Kitchen Display screen myself, no template. Own reset, keyframe animations, and media queries for the tablet and phone breakpoints</li>
       </ul>
      </details>
@@ -138,7 +138,7 @@
     <div class="proj-text">
      <p>The goal was one platform for counter, kiosk, tablet and online ordering, all sharing the same menu, orders and reports. I lead development across the stack: the Laravel API, the React/TypeScript apps and the infrastructure.</p>
      <p>Four front-end apps (POS, Kiosk, Tablet and Web) sit on one Laravel API. Reverb pushes order updates to every screen, Capacitor packages the device apps for Android, and a 9-service Docker stack brings the whole thing up with a single command.</p>
-     <ul class="stack"><li>Laravel 13</li><li>React 18</li><li>TypeScript</li><li>MySQL</li><li>Redis</li><li>Docker</li><li>Reverb</li><li>Capacitor</li><li>Stripe</li><li>GKASH</li><li>LHDN e-Invoice</li><li>MediaPipe</li><li>MinIO</li><li>Playwright</li></ul>
+     <ul class="stack"><li>Laravel</li><li>React</li><li>TypeScript</li><li>MySQL</li><li>Redis</li><li>Docker</li><li>Reverb</li><li>Capacitor</li><li>Stripe</li><li>GKASH</li><li>LHDN e-Invoice</li><li>MediaPipe</li><li>MinIO</li><li>Playwright</li></ul>
     </div>
    </div>
   </article>
@@ -158,9 +158,9 @@
      <p class="role">Contributor</p>
     </div>
     <div class="proj-text">
-     <p>A florist's Laravel order system that needed to dispatch deliveries to on-demand couriers and stay in sync with its Shopify store. I built the Lalamove v3 and Borzo integrations end to end: HMAC-SHA256 signing, route-optimised quotations, bulk dispatch and signature-verified webhooks. I also built a two-way Shopify sync.</p>
+     <p>A florist's Laravel order system that needed to dispatch deliveries to on-demand couriers and stay in sync with its Shopify store. I built the Lalamove and Borzo integrations end to end: HMAC-SHA256 signing, route-optimised quotations, bulk dispatch and signature-verified webhooks. I also built a two-way Shopify sync.</p>
      <p>I also built the in-store print pipeline. The admin renders consignment notes, gift-message cards and photo prints to PDF, and a Node.js agent on the shop PC registers its printers, polls the print queue and prints each job on the right paper size.</p>
-     <ul class="stack"><li>Laravel</li><li>Lalamove v3</li><li>Borzo</li><li>Shopify sync</li><li>Node.js print agent</li><li>PDF print queue</li><li>141 templates</li></ul>
+     <ul class="stack"><li>Laravel</li><li>Lalamove</li><li>Borzo</li><li>Shopify sync</li><li>Node.js print agent</li><li>PDF print queue</li><li>141 templates</li></ul>
     </div>
    </div>
   </article>
@@ -181,9 +181,9 @@
      <p class="role">Lead developer</p>
     </div>
     <div class="proj-text">
-     <p>Parking operators running several sites need live occupancy, unattended plate-recognition gates, season passes and billing in one place. I lead the build: a Laravel 13 API with Sanctum auth and Spatie permissions, and one React 18 + TypeScript front-end serving three portals (HQ Admin, Site Operator, Customer).</p>
+     <p>Parking operators running several sites need live occupancy, unattended plate-recognition gates, season passes and billing in one place. I lead the build: a Laravel API with Sanctum auth and Spatie permissions, and one React + TypeScript front-end serving three portals (HQ Admin, Site Operator, Customer).</p>
      <p>I integrated the LPR camera SDK so vehicles enter and exit without staff, and designed the pass and bay model shared with the on-site gate controller. It also covers GreenParking/ESG rewards, and runs on local, staging and production Docker environments.</p>
-     <ul class="stack"><li>Laravel 13</li><li>React 18</li><li>TypeScript</li><li>MySQL</li><li>Docker</li><li>Sanctum</li><li>Spatie</li><li>LPR Camera SDK</li></ul>
+     <ul class="stack"><li>Laravel</li><li>React</li><li>TypeScript</li><li>MySQL</li><li>Docker</li><li>Sanctum</li><li>Spatie</li><li>LPR Camera SDK</li></ul>
     </div>
    </div>
   </article>
@@ -203,8 +203,8 @@
      <h3>QBot POS</h3>
      <p class="role">Solo build</p>
      <div class="proj-text">
-      <p>A shop's POS has to keep taking orders when the internet drops. I built this one on my own in Ionic 8, React and TypeScript. Dexie (IndexedDB) holds orders on the device and syncs them when the connection returns, receipts go straight to an ESC/POS thermal printer, and Capacitor packages it for Android.</p>
-      <ul class="stack"><li>Ionic 8</li><li>React 19</li><li>TypeScript</li><li>Capacitor</li><li>Dexie</li><li>Tailwind</li><li>ESC/POS</li></ul>
+      <p>A shop's POS has to keep taking orders when the internet drops. I built this one on my own in Ionic, React and TypeScript. Dexie (IndexedDB) holds orders on the device and syncs them when the connection returns, receipts go straight to an ESC/POS thermal printer, and Capacitor packages it for Android.</p>
+      <ul class="stack"><li>Ionic</li><li>React</li><li>TypeScript</li><li>Capacitor</li><li>Dexie</li><li>Tailwind</li><li>ESC/POS</li></ul>
      </div>
     </div>
    </article>
@@ -224,7 +224,7 @@
      <p class="role">Contributor</p>
      <div class="proj-text">
       <p>The software that actually opens the gate. A car park has to keep charging and admitting cars when its internet is down, so this Electron app runs on the site PC, between the parking hardware and the QParking cloud. It keeps its own database and prices every stay locally.</p>
-      <ul class="stack"><li>Electron</li><li>React 18</li><li>TypeScript</li><li>Node.js</li><li>SQLite</li><li>LPR Camera SDK</li><li>Touch&rsquo;n&rsquo;Go W4G</li></ul>
+      <ul class="stack"><li>Electron</li><li>React</li><li>TypeScript</li><li>Node.js</li><li>SQLite</li><li>LPR Camera SDK</li><li>Touch&rsquo;n&rsquo;Go W4G</li></ul>
       <details>
        <summary>What I built</summary>
        <ul class="points">
@@ -238,18 +238,48 @@
    </article>
   </div>
 
+  <article class="project" id="bookflow">
+ <figure class="shots" data-proj="BookFlow">
+  <img src="upwork-covers/slides/bookflow-1-store.jpg" data-full="upwork-covers/bookflow/bookflow-1-store.png" data-cap="Store · choose a service" alt="BookFlow store page with service categories and a selected service" loading="lazy" decoding="async">
+  <img src="upwork-covers/slides/bookflow-2-complete.jpg" data-full="upwork-covers/bookflow/bookflow-2-complete.png" data-cap="Booking complete · after payment" alt="BookFlow booking confirmed page with a reference number" loading="lazy" decoding="async">
+  <img src="upwork-covers/slides/bookflow-3-bookings.jpg" data-full="upwork-covers/bookflow/bookflow-3-bookings.png" data-cap="Backoffice · bookings" alt="BookFlow backoffice bookings list with status tabs and paid revenue" loading="lazy" decoding="async">
+  <img src="upwork-covers/slides/bookflow-4-booking-detail.jpg" data-full="upwork-covers/bookflow/bookflow-4-booking-detail.png" data-cap="Backoffice · booking detail" alt="BookFlow booking detail with payment, progress and status actions" loading="lazy" decoding="async">
+  <img src="upwork-covers/slides/bookflow-5-services.jpg" data-full="upwork-covers/bookflow/bookflow-5-services.png" data-cap="Backoffice · services" alt="BookFlow backoffice services list" loading="lazy" decoding="async">
+ </figure>
+   <div class="proj-body">
+    <div>
+     <p class="meta">07 &mdash; Booking &amp; online payment</p>
+     <h3>BookFlow</h3>
+     <p class="role">Solo build &middot; personal project</p>
+    </div>
+    <div class="proj-text">
+     <p>A booking app for a salon or service business. Customers pick a service and a time, then pay online without creating an account. Staff manage bookings, categories and services from a backoffice.</p>
+     <ul class="stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind CSS</li><li>Laravel</li><li>Stripe Checkout</li><li>MySQL</li><li>Docker</li></ul>
+     <details>
+      <summary>What I built</summary>
+      <ul class="points">
+       <li>A Next.js App Router front-end, with server components loading data from a Laravel API</li>
+       <li>Stripe Checkout for payment. A signature-verified webhook confirms the booking, not the redirect back to the site</li>
+       <li>The booking and its Stripe session are created in one database transaction, so a failed Stripe call leaves nothing behind</li>
+       <li>Sanctum cookie login for staff, and one Docker Compose file for the whole stack</li>
+      </ul>
+     </details>
+    </div>
+   </div>
+  </article>
+
   <div class="grid3">
    <article class="card" id="saltycustoms">
     <span class="slug">Apparel e-commerce &middot; team contributor</span>
     <h3>SaltyCustoms</h3>
-    <p>Laravel 8 e-commerce platform for custom-printed apparel. Two storefronts share one back-office across 245 Blade templates, with pricing per print method, size breakdowns and corporate ordering. I joined the existing codebase to connect it to accounting and add analytics tracking.</p>
-    <ul class="stack"><li>Laravel 8</li><li>Blade</li><li>Bootstrap 4</li><li>jQuery</li><li>QuickBooks</li><li>GA4</li><li>Meta Pixel</li></ul>
+    <p>Laravel e-commerce platform for custom-printed apparel. Two storefronts share one back-office across 245 Blade templates, with pricing per print method, size breakdowns and corporate ordering. I joined the existing codebase to connect it to accounting and add analytics tracking.</p>
+    <ul class="stack"><li>Laravel</li><li>Blade</li><li>Bootstrap</li><li>jQuery</li><li>QuickBooks</li><li>GA4</li><li>Meta Pixel</li></ul>
     <details>
      <summary>What I built</summary>
      <ul class="points">
       <li>Added the QuickBooks Online integration: OAuth setup, the sync functions, and migrations to link customer accounts and orders to their QuickBooks records</li>
       <li>Put GA4 and Meta Pixel tracking into the storefront. Blade loops build the <code>gtag</code> payloads for add-to-cart, remove-from-cart and purchase events out of the real cart data. Added the Google Reviews badge as well</li>
-      <li>Touched 15 Blade templates across the Bootstrap 4 and jQuery storefront and the back-office: cart, checkout, product, order detail and member admin</li>
+      <li>Touched 15 Blade templates across the Bootstrap and jQuery storefront and the back-office: cart, checkout, product, order detail and member admin</li>
      </ul>
     </details>
    </article>
@@ -257,7 +287,7 @@
     <span class="slug">Business management &amp; POS &middot; contributor</span>
     <h3>Appolous BMS</h3>
     <p>Appolous's cloud business-management and POS product for small businesses, covering sales, inventory, clients and visit tracking. I worked on the Laravel backend, mostly performance, queues and third-party integrations.</p>
-    <ul class="stack"><li>Laravel 10</li><li>Octane</li><li>Redis</li><li>Stripe</li><li>Meta Business SDK</li><li>Lazada</li><li>MySQL</li></ul>
+    <ul class="stack"><li>Laravel</li><li>Octane</li><li>Redis</li><li>Stripe</li><li>Meta Business SDK</li><li>Lazada</li><li>MySQL</li></ul>
     <details>
      <summary>What I built</summary>
      <ul class="points">
@@ -295,10 +325,10 @@
   </div>
   <dl class="rows wide">
    <div><dt>Payments</dt><dd>Stripe (PHP SDK), Stripe.js / React, GKASH (Malaysia), checkout &amp; webhooks</dd></div>
-   <div><dt>Accounting</dt><dd>QuickBooks (v3 SDK), Xero (OAuth2), token refresh</dd></div>
+   <div><dt>Accounting</dt><dd>QuickBooks (SDK), Xero (OAuth2), token refresh</dd></div>
    <div><dt>E-invoicing &amp; tax</dt><dd>LHDN MyInvois, e-invoice submission, MSIC tax codes</dd></div>
    <div><dt>E-commerce</dt><dd>Shopify, Lazada (PHP SDK), Admin GraphQL fulfilment</dd></div>
-   <div><dt>Delivery</dt><dd>Lalamove v3, Borzo, HMAC-SHA256 signing, delivery webhooks</dd></div>
+   <div><dt>Delivery</dt><dd>Lalamove, Borzo, HMAC-SHA256 signing, delivery webhooks</dd></div>
    <div><dt>Real-time &amp; email</dt><dd>Pusher, Laravel Reverb, MailerSend, Mailgun</dd></div>
    <div><dt>Storage &amp; files</dt><dd>DigitalOcean Spaces, AWS S3 (Flysystem), MinIO, PDF / Excel export</dd></div>
    <div><dt>Analytics</dt><dd>GA4 / gtag events, Meta Pixel, Google Reviews badge</dd></div>
@@ -371,7 +401,7 @@
    <h3 class="sub">Technical experience</h3>
    <dl class="rows">
     <div><dt>Backend</dt><dd>Laravel, PHP, Node.js, Express</dd></div>
-    <div><dt>Frontend</dt><dd>React, TypeScript, JavaScript, HTML, CSS, Blade, Tailwind, Bootstrap, jQuery</dd></div>
+    <div><dt>Frontend</dt><dd>React, Next.js, TypeScript, JavaScript, HTML, CSS, Blade, Tailwind, Bootstrap, jQuery</dd></div>
     <div><dt>APIs</dt><dd>REST, webhooks, OAuth2, Sanctum</dd></div>
     <div><dt>Data</dt><dd>MySQL, PostgreSQL, Redis, SQLite</dd></div>
     <div><dt>Apps</dt><dd>Ionic, Capacitor for Android, Electron, Dexie for offline data</dd></div>

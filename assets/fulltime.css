@@ -103,6 +103,8 @@ h2{font-size:32px;line-height:1.2;letter-spacing:-.02em;font-weight:600}
 code{font:.92em var(--mono);color:#d1b894}
 .sub{margin:72px 0 24px;font:13px var(--mono);font-weight:400;color:var(--ac)}
 .grid.three{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card.wide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;align-items:start}
+.wide .ttl{margin-top:0}
 .three .card{padding:22px;background:var(--bg2);border:1px solid var(--line);border-radius:10px}
 .three .ttl{margin-top:0}
 .three .ttl h3{font-size:17px}
@@ -161,7 +163,7 @@ footer{padding:92px 0 36px;background:#121417;border-top:1px solid var(--line)}
 @media (max-width:900px){
   .hero{grid-template-columns:minmax(0,1fr);padding:56px 0 64px}
   .about,.ct{grid-template-columns:minmax(0,1fr);gap:40px}
-  .grid,.grid.three{grid-template-columns:minmax(0,1fr)}
+  .grid,.grid.three,.card.wide{grid-template-columns:minmax(0,1fr)}
   .sk{grid-template-columns:repeat(2,minmax(0,1fr))}
   .job{grid-template-columns:minmax(0,1fr);gap:4px}
   .pic{max-width:280px}
